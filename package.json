@@ -1,0 +1,28 @@
+{
+  "name": "miu-online-voting-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MIU Online Voting System - Misr International University (React + Express + MySQL)",
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -n api,web -c red,blue \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "db:setup": "npm --prefix backend run db:setup",
+    "admin:create": "npm --prefix backend run admin:create",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "test": "npm --prefix backend test && npm --prefix frontend test",
+    "test:backend": "npm --prefix backend test",
+    "test:frontend": "npm --prefix frontend test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "dependencies": {
+    "all": "^0.0.0"
+  }
+}

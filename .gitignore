@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+
+# environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# build output
+frontend/dist/
+backend/dist/
+coverage/
+
+# user uploads (persistent storage lives outside git)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# local zips
+*.zip
+.dev-secrets.json
